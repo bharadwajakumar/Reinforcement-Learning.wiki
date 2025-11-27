@@ -13,5 +13,7 @@ https://nptel.ac.in/courses/106106143
 
 
 
+# Syllabus
 
 
+[BCSE432E_REINFORCEMENT-LEARNING_ETH_1.0_74_BCSE432E.pdf](https://github.com/user-attachments/files/23785391/BCSE432E_REINFORCEMENT-LEARNING_ETH_1.0_74_BCSE432E.pdf)
