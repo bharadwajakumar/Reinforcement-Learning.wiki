@@ -38,3 +38,5 @@ https://nptel.ac.in/courses/106106143
 https://medium.com/@cedric.vandelaer/reinforcement-learning-an-introduction-part-1-4-866695deb4d1
 
 https://github.com/LyWangPX/Reinforcement-Learning-2nd-Edition-by-Sutton-Exercise-Solutions
+
+https://github.com/zyxue/youtube_RL_course_by_David_Silver
