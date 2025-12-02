@@ -40,3 +40,5 @@ https://medium.com/@cedric.vandelaer/reinforcement-learning-an-introduction-part
 https://github.com/LyWangPX/Reinforcement-Learning-2nd-Edition-by-Sutton-Exercise-Solutions
 
 https://github.com/zyxue/youtube_RL_course_by_David_Silver
+
+https://app.presentations.ai/view/6OaUn8hln5
