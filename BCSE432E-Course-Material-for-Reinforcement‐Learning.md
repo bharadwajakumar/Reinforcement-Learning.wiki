@@ -19,6 +19,12 @@ https://nptel.ac.in/courses/106106143
 [BCSE432E_REINFORCEMENT-LEARNING_ETH_1.0_74_BCSE432E.pdf](https://github.com/user-attachments/files/23785391/BCSE432E_REINFORCEMENT-LEARNING_ETH_1.0_74_BCSE432E.pdf)
 
 
+# Course Plan
+
+
+[BCSE432E_RL_Course_plan.pdf](https://github.com/user-attachments/files/24118655/BCSE432E_RL_Course_plan.pdf)
+
+
 # Books
 
 
@@ -31,6 +37,13 @@ https://nptel.ac.in/courses/106106143
 [2201.02135v5.pdf](https://github.com/user-attachments/files/23876288/2201.02135v5.pdf)
 
 [RLAlgsInMDPs.pdf](https://github.com/user-attachments/files/23876321/RLAlgsInMDPs.pdf)
+
+ 
+[Maxim Lapan - Deep Reinforcement Learning Hands-On_ Apply modern RL methods to practical problems.pdf](https://github.com/user-attachments/files/24118703/Maxim.Lapan.-.Deep.Reinforcement.Learning.Hands-On_.Apply.modern.RL.methods.to.practical.problems.pdf)
+
+
+[Alexander Zai, Brandon Brown - Deep Reinforcement Learning in Action (2020, Manning Publications) - libgen.li.pdf](https://github.com/user-attachments/files/24118706/Alexander.Zai.Brandon.Brown.-.Deep.Reinforcement.Learning.in.Action.2020.Manning.Publications.-.libgen.li.pdf)
+
 
 
 #  Materials
