@@ -38,11 +38,17 @@ https://nptel.ac.in/courses/106106143
 
 [RLAlgsInMDPs.pdf](https://github.com/user-attachments/files/23876321/RLAlgsInMDPs.pdf)
 
+
+
+[Aske Plaat - Deep Reinforcement Learning.pdf](https://github.com/user-attachments/files/24118724/Aske.Plaat.-.Deep.Reinforcement.Learning.pdf)
+
  
 [Maxim Lapan - Deep Reinforcement Learning Hands-On_ Apply modern RL methods to practical problems.pdf](https://github.com/user-attachments/files/24118703/Maxim.Lapan.-.Deep.Reinforcement.Learning.Hands-On_.Apply.modern.RL.methods.to.practical.problems.pdf)
 
 
-[Alexander Zai, Brandon Brown - Deep Reinforcement Learning in Action (2020, Manning Publications) - libgen.li.pdf](https://github.com/user-attachments/files/24118706/Alexander.Zai.Brandon.Brown.-.Deep.Reinforcement.Learning.in.Action.2020.Manning.Publications.-.libgen.li.pdf)
+ 
+[Alexander Zai, Brandon Brown - Deep Reinforcement Learning in Action.pdf](https://github.com/user-attachments/files/24118716/Alexander.Zai.Brandon.Brown.-.Deep.Reinforcement.Learning.in.Action.pdf)
+
 
 
 
