@@ -50,6 +50,17 @@ https://nptel.ac.in/courses/106106143
 [Alexander Zai, Brandon Brown - Deep Reinforcement Learning in Action.pdf](https://github.com/user-attachments/files/24118716/Alexander.Zai.Brandon.Brown.-.Deep.Reinforcement.Learning.in.Action.pdf)
 
 
+# CAT-1 Paper
+
+[50319_BCSE432E_CAT_1.pdf](https://github.com/user-attachments/files/25032244/50319_BCSE432E_CAT_1.pdf)
+
+
+# CAT-1 Answers
+
+
+[Answers.pdf](https://github.com/user-attachments/files/25032246/Answers.pdf)
+
+
 
 
 #  Materials
