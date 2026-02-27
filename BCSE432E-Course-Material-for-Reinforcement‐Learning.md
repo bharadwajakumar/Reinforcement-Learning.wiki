@@ -22,7 +22,7 @@ https://nptel.ac.in/courses/106106143
 # Course Plan
 
 
-[BCSE432E_RL_Course_plan.pdf](https://github.com/user-attachments/files/24118655/BCSE432E_RL_Course_plan.pdf)
+[BCSE432E_RL_Course_plan_revised.pdf](https://github.com/user-attachments/files/25597060/BCSE432E_RL_Course_plan_revised.pdf)
 
 
 # Books
