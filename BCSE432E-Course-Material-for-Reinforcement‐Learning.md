@@ -60,7 +60,10 @@ https://nptel.ac.in/courses/106106143
 
 [Answers.pdf](https://github.com/user-attachments/files/25032246/Answers.pdf)
 
+CAT-2 Answers
 
+
+[Answer_CAT-2.pdf](https://github.com/user-attachments/files/26458592/Answer_CAT-2.pdf)
 
 
 #  Materials
