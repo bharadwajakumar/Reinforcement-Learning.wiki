@@ -65,6 +65,11 @@ CAT-2 Answers
 
 [Answer_CAT-2.pdf](https://github.com/user-attachments/files/26458592/Answer_CAT-2.pdf)
 
+FAT Question Paper
+
+[FAT_RR_APR26_CH2025260502300_Set[#41959].pdf](https://github.com/user-attachments/files/29232879/FAT_RR_APR26_CH2025260502300_Set.41959.pdf)
+
+
 
 #  Materials
 
