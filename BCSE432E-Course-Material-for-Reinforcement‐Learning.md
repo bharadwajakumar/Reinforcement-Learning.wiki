@@ -60,12 +60,18 @@ https://nptel.ac.in/courses/106106143
 
 [Answers.pdf](https://github.com/user-attachments/files/25032246/Answers.pdf)
 
-CAT-2 Answers
+# CAT-2 Question Paper
+
+[50319_BCSE432E_CAT_2.pdf](https://github.com/user-attachments/files/29232917/50319_BCSE432E_CAT_2.pdf)
+
+Password for QP: 50319
+
+# CAT-2 Answers
 
 
 [Answer_CAT-2.pdf](https://github.com/user-attachments/files/26458592/Answer_CAT-2.pdf)
 
-FAT Question Paper
+# FAT Question Paper
 
 [FAT_RR_APR26_CH2025260502300_Set[#41959].pdf](https://github.com/user-attachments/files/29232879/FAT_RR_APR26_CH2025260502300_Set.41959.pdf)
 
