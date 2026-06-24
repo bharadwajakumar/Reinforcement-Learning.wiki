@@ -9,9 +9,11 @@ https://amfarahmand.github.io/IntroRL/
 
 https://rll.berkeley.edu/deeprlcoursesp17/
 
+https://rail.eecs.berkeley.edu/deeprlcourse/
+
 https://nptel.ac.in/courses/106106143
 
-
+https://huggingface.co/learn/deep-rl-course/unit0/introduction
 
 # Syllabus
 
