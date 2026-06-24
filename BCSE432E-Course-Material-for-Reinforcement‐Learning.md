@@ -15,6 +15,9 @@ https://nptel.ac.in/courses/106106143
 
 https://huggingface.co/learn/deep-rl-course/unit0/introduction
 
+https://towardsdatascience.com/best-free-courses-and-resources-to-learn-reinforcement-learning-ed6633608cb2/
+
+
 # Syllabus
 
 
