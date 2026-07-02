@@ -17,6 +17,9 @@ https://huggingface.co/learn/deep-rl-course/unit0/introduction
 
 https://towardsdatascience.com/best-free-courses-and-resources-to-learn-reinforcement-learning-ed6633608cb2/
 
+https://wiki.pathmind.com/deep-reinforcement-learning
+
+
 
 # Syllabus
 
