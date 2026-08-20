@@ -58,15 +58,22 @@ https://wiki.pathmind.com/deep-reinforcement-learning
 [Alexander Zai, Brandon Brown - Deep Reinforcement Learning in Action.pdf](https://github.com/user-attachments/files/24118716/Alexander.Zai.Brandon.Brown.-.Deep.Reinforcement.Learning.in.Action.pdf)
 
 
-# CAT-1 Paper
+# CAT-1 Paper 2025-26
 
 [50319_BCSE432E_CAT_1.pdf](https://github.com/user-attachments/files/25032244/50319_BCSE432E_CAT_1.pdf)
 
-
-# CAT-1 Answers
-
+# CAT-1 Answers 2025-26
 
 [Answers.pdf](https://github.com/user-attachments/files/25032246/Answers.pdf)
+
+#  CAT-1 Paper 2026 - 27
+
+[CAT1-E1-QP-AFTER MODERATION-TO-PRINT.pdf](https://github.com/user-attachments/files/31248355/CAT1-E1-QP-AFTER.MODERATION-TO-PRINT.pdf)
+
+# CAT-1 Answers 2026 - 27
+
+[E1_answers.pdf](https://github.com/user-attachments/files/31248369/E1_answers.pdf)
+
 
 # CAT-2 Question Paper
 
