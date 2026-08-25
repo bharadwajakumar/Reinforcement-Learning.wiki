@@ -66,25 +66,35 @@ https://wiki.pathmind.com/deep-reinforcement-learning
 
 [Answers.pdf](https://github.com/user-attachments/files/25032246/Answers.pdf)
 
-#  CAT-1 Paper 2026 - 27
+#  CAT-1 Paper for E1 Slot 2026 - 27
 
 [CAT1-E1-QP-AFTER MODERATION-TO-PRINT.pdf](https://github.com/user-attachments/files/31248355/CAT1-E1-QP-AFTER.MODERATION-TO-PRINT.pdf)
 
-# CAT-1 Answers 2026 - 27
+# CAT-1 Answers for E1 Slot 2026 - 27
 
 [E1_answers.pdf](https://github.com/user-attachments/files/31248369/E1_answers.pdf)
 
+# CAT-1 Question Paper  for E2 Slot 2026-27
 
-# CAT-2 Question Paper
+[CAT1_E2_Modearated.pdf](https://github.com/user-attachments/files/31411355/CAT1_E2_Modearated.pdf)
+
+
+# CAT-1 Answers  for E2 Slot 2026-27
+
+
+[E2_answers.pdf](https://github.com/user-attachments/files/31411389/E2_answers.pdf)
+
+
+# CAT-2 Question Paper  2025-26
 
 [50319_BCSE432E_CAT_2.pdf](https://github.com/user-attachments/files/29232917/50319_BCSE432E_CAT_2.pdf)
 
 Password for QP: 50319
 
-# CAT-2 Answers
-
+# CAT-2 Answers   2025-26
 
 [Answer_CAT-2.pdf](https://github.com/user-attachments/files/26458592/Answer_CAT-2.pdf)
+
 
 # FAT Question Paper
 
