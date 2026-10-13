@@ -95,11 +95,21 @@ Password for QP: 50319
 
 [Answer_CAT-2.pdf](https://github.com/user-attachments/files/26458592/Answer_CAT-2.pdf)
 
+CAT-2 QP & Answers
+
+[E1-RL-CAT2-QP-After Moderation.pdf](https://github.com/user-attachments/files/33361936/E1-RL-CAT2-QP-After.Moderation.pdf)
+
+[CAT2_RL_QP_E2_Final.pdf](https://github.com/user-attachments/files/33361940/CAT2_RL_QP_E2_Final.pdf)
+
+[Answers_E1_CAT2.pdf](https://github.com/user-attachments/files/33362002/Answers_E1_CAT2.pdf)
+
+[Answers_E2_CAT2.pdf](https://github.com/user-attachments/files/33362003/Answers_E2_CAT2.pdf)
+
 
 # FAT Question Paper
 
 [FAT_RR_APR26_CH2025260502300_Set[#41959].pdf](https://github.com/user-attachments/files/29232879/FAT_RR_APR26_CH2025260502300_Set.41959.pdf)
-
+ 
 
 
 #  Materials
